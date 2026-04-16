@@ -1,0 +1,40 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+publish/
+artifacts/
+TestResults/
+coverage/
+
+# Visual Studio
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code / IDE
+.idea/
+.vscode/*.user
+.vscode/*.code-workspace
+
+# NuGet packages
+packages/
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+
+# Local database files
+*.mdf
+*.ldf
+*.ndf
+*.dbmdl
+server.override.txt
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

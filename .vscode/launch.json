@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET Launch Gr8Food",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-gr8food",
+      "program": "${workspaceFolder}/Gr8FoodManagementSystem/bin/Debug/net7.0-windows/Gr8FoodManagementSystem.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/Gr8FoodManagementSystem",
+      "console": "internalConsole",
+      "stopAtEntry": false
+    }
+  ]
+}
